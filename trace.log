@@ -1,0 +1,17 @@
+Initial | Overview | — | GetDiff calls 0 | LineString 812 + Polygon 812 | /changeset/812
+Opened | Node 9007199254740993 · v3 | After | GetDiff calls 1 | Point 9007199254740993 10.375 49.375 | /changeset/812
+Before | Node 9007199254740993 · v3 | Before | GetDiff calls 1 | Point 9007199254740993 10.25 49.25 | /changeset/812
+After | Node 9007199254740993 · v3 | After | GetDiff calls 1 | Point 9007199254740993 10.375 49.375 | /changeset/812
+Deleted | Node 20 · v7 | Before | GetDiff calls 2 | Point 20 10.75 49.75 | /changeset/812
+Reversed | Way 9007199254740993 · v3 | After | GetDiff calls 3 | LineString 9007199254740993 | /changeset/812
+Members only | Relation 9007199254740993 · v3 | After | GetDiff calls 4 | No geometry | /changeset/812
+Closed | Overview | — | GetDiff calls 4 | LineString 812 + Polygon 812 | /changeset/812
+✔ Trace a node, a deleted edit, a reversed way and a relation, then close the diff (195.500834ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 406.156

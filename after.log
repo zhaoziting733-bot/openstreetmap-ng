@@ -1,0 +1,28 @@
+✔ The sidebar loads comments, exact version links and bounds without prefetching revisions (67.592541ms)
+✔ Changing changesets reuses the sidebar with fresh bounds and releases focus on close (66.219708ms)
+✔ Opening and closing the diff keeps the current changeset, URL, discussion and history length (86.035291ms)
+✔ Node diff shows added, modified and deleted tags and switches geometry without another request (130.308542ms)
+✔ Created, deleted and restored revisions focus only the visible side (198.805292ms)
+✔ Ways with the same numeric ID and revision as a node use way geometry on both sides (135.248333ms)
+✔ A failed request can be retried on the same revision without reloading the changeset (135.596125ms)
+✔ An older response arriving after selection cannot replace the current revision or map (96.253333ms)
+✔ Closing during a delayed request releases its signal and keeps the changeset bounds (65.720875ms)
+✔ Switching the route during comparison discards the old geometry, diff and zoom subscription (104.014292ms)
+✔ No revisions leaves the discussion usable without a diff action (47.794125ms)
+✔ A relation with duplicate members, changed roles and no geometry clears the point and keeps order (97.759875ms)
+✔ An insertion between shared members trims both ends and retains original positions across pages (103.688667ms)
+✔ A single changed member role survives equal prefix and suffix trimming (95.441375ms)
+✔ Literal markup, long semicolon lists, blank strings, Unicode and a constructor tag survive encoding (90.237041ms)
+✔ A revision with unchanged tags, position and members shows the empty state (88.698625ms)
+✔ A changeset without bounds still clears the focused element on close (90.910208ms)
+✔ Closing the entire sidebar while focused removes all GeoJSON and subscriptions (91.300333ms)
+✔ A missing predecessor can be retried without leaving stale member details (123.321417ms)
+✔ Coordinates separated by 0.0000001 degrees survive the wire format, labels and map focus (96.183083ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2225.036208

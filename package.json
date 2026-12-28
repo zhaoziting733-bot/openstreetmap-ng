@@ -1,0 +1,20 @@
+{
+  "name": "changeset-diff-checks",
+  "private": true,
+  "scripts": {
+    "test": "node --test --test-reporter=spec changeset.test.mjs"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "2.11.0",
+    "@preact/signals": "2.8.2",
+    "@std/collections": "npm:@jsr/std__collections@1.1.6",
+    "@std/datetime": "npm:@jsr/std__datetime@0.225.7",
+    "@std/text": "npm:@jsr/std__text@1.0.17",
+    "@zod/zod": "npm:@jsr/zod__zod@4.3.6",
+    "esbuild": "0.25.12",
+    "i18next": "25.9.0",
+    "jsdom": "26.1.0",
+    "maplibre-gl": "5.21.0",
+    "preact": "10.29.0"
+  }
+}

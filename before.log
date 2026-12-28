@@ -1,0 +1,285 @@
+✔ The sidebar loads comments, exact version links and bounds without prefetching revisions (67.4745ms)
+✔ Changing changesets reuses the sidebar with fresh bounds and releases focus on close (66.684292ms)
+✖ Opening and closing the diff keeps the current changeset, URL, discussion and history length (46.260709ms)
+✖ Node diff shows added, modified and deleted tags and switches geometry without another request (46.401708ms)
+✖ Created, deleted and restored revisions focus only the visible side (48.168ms)
+✖ Ways with the same numeric ID and revision as a node use way geometry on both sides (45.375084ms)
+✖ A failed request can be retried on the same revision without reloading the changeset (45.713417ms)
+✖ An older response arriving after selection cannot replace the current revision or map (44.672209ms)
+✖ Closing during a delayed request releases its signal and keeps the changeset bounds (47.675375ms)
+✖ Switching the route during comparison discards the old geometry, diff and zoom subscription (43.710875ms)
+✔ No revisions leaves the discussion usable without a diff action (43.838625ms)
+✖ A relation with duplicate members, changed roles and no geometry clears the point and keeps order (44.275458ms)
+✖ An insertion between shared members trims both ends and retains original positions across pages (45.436458ms)
+✖ A single changed member role survives equal prefix and suffix trimming (44.786583ms)
+✖ Literal markup, long semicolon lists, blank strings, Unicode and a constructor tag survive encoding (46.623042ms)
+✖ A revision with unchanged tags, position and members shows the empty state (45.623083ms)
+✖ A changeset without bounds still clears the focused element on close (43.196292ms)
+✖ Closing the entire sidebar while focused removes all GeoJSON and subscriptions (43.127042ms)
+✖ A missing predecessor can be retried without leaving stale member details (43.289917ms)
+✖ Coordinates separated by 0.0000001 degrees survive the wire format, labels and map focus (43.911833ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 3
+ℹ fail 17
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1363.676209
+
+✖ failing tests:
+
+test at changeset.test.mjs:85:1
+✖ Opening and closing the diff keeps the current changeset, URL, discussion and history length (46.260709ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:89:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:106:1
+✖ Node diff shows added, modified and deleted tags and switches geometry without another request (46.401708ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:108:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:140:1
+✖ Created, deleted and restored revisions focus only the visible side (48.168ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:142:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:163:1
+✖ Ways with the same numeric ID and revision as a node use way geometry on both sides (45.375084ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:165:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:183:1
+✖ A failed request can be retried on the same revision without reloading the changeset (45.713417ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:190:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:207:1
+✖ An older response arriving after selection cannot replace the current revision or map (44.672209ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:212:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:224:1
+✖ Closing during a delayed request releases its signal and keeps the changeset bounds (47.675375ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:227:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:237:1
+✖ Switching the route during comparison discards the old geometry, diff and zoom subscription (43.710875ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:239:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:280:1
+✖ A relation with duplicate members, changed roles and no geometry clears the point and keeps order (44.275458ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:282:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:302:1
+✖ An insertion between shared members trims both ends and retains original positions across pages (45.436458ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:316:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:331:1
+✖ A single changed member role survives equal prefix and suffix trimming (44.786583ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:340:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:345:1
+✖ Literal markup, long semicolon lists, blank strings, Unicode and a constructor tag survive encoding (46.623042ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:366:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:378:1
+✖ A revision with unchanged tags, position and members shows the empty state (45.623083ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:385:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:392:1
+✖ A changeset without bounds still clears the focused element on close (43.196292ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:395:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:402:1
+✖ Closing the entire sidebar while focused removes all GeoJSON and subscriptions (43.127042ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:404:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:414:1
+✖ A missing predecessor can be retried without leaving stale member details (43.289917ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:421:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at changeset.test.mjs:438:1
+✖ Coordinates separated by 0.0000001 degrees survive the wire format, labels and map focus (43.911833ms)
+  AssertionError [ERR_ASSERTION]: Missing Open changeset diff control
+      at begin (changeset.test.mjs:49:10)
+      at TestContext.<anonymous> (changeset.test.mjs:457:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
