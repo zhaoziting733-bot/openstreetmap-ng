@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.100",
+    "@preact/signals": "^2.8.2",
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.624",
+    "preact": "^10.29.0"
+  }
+}

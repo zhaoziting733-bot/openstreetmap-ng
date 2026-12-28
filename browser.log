@@ -1,0 +1,9 @@
+Local browser fixture, macOS arm64
+PASS image/jpeg selector change, Map test test.jpg / 15836 bytes
+PASS image/png selector change, Map test test.png / 14284 bytes
+PASS image/webp selector change, Map test test.webp / 7528 bytes
+PASS image/svg+xml selector change, Map test test.svg / 8554 bytes
+PASS application/pdf selector change, Map test test.pdf / 2838 bytes
+PASS cropped SVG reloaded with marker and XML-safe Unicode attribution
+PASS Unicode PDF
+All checks passed

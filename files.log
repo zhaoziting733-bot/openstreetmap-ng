@@ -1,0 +1,13 @@
+PASS image/jpeg selector change, Map test test.jpg / 8817 bytes
+PASS image/png selector change, Map test test.png / 6518 bytes
+PASS image/webp selector change, Map test test.webp / 3440 bytes
+PASS image/svg+xml selector change, Map test test.svg / 2894 bytes
+PASS application/pdf selector change, Map test test.pdf / 2834 bytes
+All checks passed
+PASS crop, marker, map and attribution in SVG and PDF at DPR 1 OpenStreetMap contributors
+PASS crop, marker, map and attribution in SVG and PDF at DPR 1 地图 <组> & «©»
+PASS crop, marker, map and attribution in SVG and PDF at DPR 1 (disabled)
+PASS crop, marker, map and attribution in SVG and PDF at DPR 2 OpenStreetMap contributors
+PASS crop, marker, map and attribution in SVG and PDF at DPR 2 地图 <组> & «©»
+PASS crop, marker, map and attribution in SVG and PDF at DPR 2 (disabled)
+PASS tiny crops
