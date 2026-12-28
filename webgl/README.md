@@ -15,3 +15,9 @@ The check runs MapLibre GL JS 5.21.0 with a local GeoJSON line and a background 
 Each run checks a pin inside the crop, a pin outside the crop with attribution disabled, and the full map with no pin, in SVG, PDF and PNG. Tests reload all nine outputs, render PDFs with PDF.js and check dimensions, background, road, pin, attribution box and marker layer removal. Text checks cover SVG and PDF. The fractional crop intentionally rounds each edge inward in physical pixels.
 
 Chrome 159 on macOS arm64 completed all nine cases at [1×](1-webgl.png) and [2×](2-webgl.png). The screenshots show one cropped output per format and results for all nine cases. The full sidebar is exercised separately by the [parent fixture](../README.md). Prepared with OpenAI Codex assistance.
+
+## Windows
+
+[Windows output](windows.log) records 9/9 passes at each pixel ratio in Chrome 159 with an RTX 4090 via ANGLE D3D11. The renderer string comes from the actual map canvas. These are functional checks of a local vector line and marker, with no timing or throughput claims.
+
+To repeat on Windows with Python 3.10 or newer and Chrome in Program Files, build the output above and run `python windows-check.py`. It serves that output on a temporary loopback port, loads it from clean headless profiles at 1× and 2× and checks the test log in each DOM. The recorded run used the same files sent to the runner as an in-memory archive. This local runner reads them directly from `out`.

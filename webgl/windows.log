@@ -1,0 +1,24 @@
+Renderer: ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)
+HeadlessChrome/159.0.0.0 MapLibre 5.21.0 DPR 1
+PASS image/svg+xml inside 458x258 credit=true markerRGB=19,38,255
+PASS image/svg+xml outside 458x258 credit=false markerRGB=18,128,62
+PASS image/svg+xml absent 720x480 credit=true markerRGB=18,128,62
+PASS application/pdf inside 458x258 credit=true markerRGB=19,38,255
+PASS application/pdf outside 458x258 credit=false markerRGB=18,128,62
+PASS application/pdf absent 720x480 credit=true markerRGB=18,128,62
+PASS image/png inside 458x258 credit=true markerRGB=19,38,255
+PASS image/png outside 458x258 credit=false markerRGB=18,128,62
+PASS image/png absent 720x480 credit=true markerRGB=18,128,62
+PASS 9 WebGL exports
+Renderer: ANGLE (NVIDIA, NVIDIA GeForce RTX 4090 (0x00002684) Direct3D11 vs_5_0 ps_5_0, D3D11)
+HeadlessChrome/159.0.0.0 MapLibre 5.21.0 DPR 2
+PASS image/svg+xml inside 918x518 credit=true markerRGB=19,38,255
+PASS image/svg+xml outside 918x518 credit=false markerRGB=18,128,62
+PASS image/svg+xml absent 1440x960 credit=true markerRGB=18,128,62
+PASS application/pdf inside 918x518 credit=true markerRGB=19,38,255
+PASS application/pdf outside 918x518 credit=false markerRGB=18,128,62
+PASS application/pdf absent 1440x960 credit=true markerRGB=18,128,62
+PASS image/png inside 918x518 credit=true markerRGB=19,38,255
+PASS image/png outside 918x518 credit=false markerRGB=18,128,62
+PASS image/png absent 1440x960 credit=true markerRGB=18,128,62
+PASS 9 WebGL exports
