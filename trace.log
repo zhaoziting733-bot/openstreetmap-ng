@@ -1,0 +1,21 @@
+Source: patched working tree
+Node: v22.23.5
+$ node --test --test-reporter=spec inspect.mjs
+Load /node/42/history size=10 page=1 tagsDiff=false versions=57..48
+Select 25 /node/42/history?limit=25 size=25 page=1 tagsDiff=false versions=57..33
+Next page /node/42/history?limit=25&page=2 size=25 page=2 tagsDiff=false versions=32..8
+Select 50 /node/42/history?limit=50 size=50 page=1 tagsDiff=false versions=57..8
+Group by tag /node/42/history?limit=50 size=50 page=1 tagsDiff=true lit 50 changes, name 50 changes, shelter 50 changes
+Show versions /node/42/history?limit=50 size=50 page=1 tagsDiff=false versions=57..8
+Select 10 /node/42/history size=10 page=1 tagsDiff=false versions=57..48
+✔ Replay page-size changes and grouped tag history (189.017084ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 386.218041
+
+exit=0

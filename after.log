@@ -1,0 +1,24 @@
+Source: patched working tree
+Node: v22.23.5
+$ node --test --test-reporter=spec history.test.mjs
+✔ History links list versions in descending order and mark only the latest (66.782375ms)
+✔ The diff control shows additions, modifications and deletions, and toggles storage (40.613208ms)
+✔ Changing 10 → 25 → 50 → 10 preserves the element and resets the page and cursor (125.172ms)
+✔ A direct link with limit=25&page=2 loads the middle page and keeps its limit on page 3 (65.560459ms)
+✔ Back and forward restore limits, ranges and version links after a page-size change (176.314208ms)
+✔ An unsupported limit falls back to 10 before sending a request (33.181916ms)
+✔ Grouped history asks for predecessors without overwriting a disabled diff preference (66.850125ms)
+✔ A page-boundary deletion, an unchanged version and a restoration are distinguished (39.721ms)
+✔ Multiple keys retain blank values, non-Latin text and literal markup (37.176375ms)
+✔ A tag named constructor appears and disappears like any other key (36.850333ms)
+✔ An unchanged page shows the English empty state and the next page contains creation (41.586959ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 913.955458
+
+exit=0

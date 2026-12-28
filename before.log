@@ -1,0 +1,163 @@
+Source: 918b3ccff8a20cba4bf68d96e00d1ffe0710dd93
+Node: v22.23.5
+$ node --test --test-reporter=spec history.test.mjs
+✔ History links list versions in descending order and mark only the latest (65.473583ms)
+✔ The diff control shows additions, modifications and deletions, and toggles storage (38.109625ms)
+✖ Changing 10 → 25 → 50 → 10 preserves the element and resets the page and cursor (36.385166ms)
+✖ A direct link with limit=25&page=2 loads the middle page and keeps its limit on page 3 (35.160208ms)
+✖ Back and forward restore limits, ranges and version links after a page-size change (36.208792ms)
+✖ An unsupported limit falls back to 10 before sending a request (34.973625ms)
+✖ Grouped history asks for predecessors without overwriting a disabled diff preference (31.7265ms)
+✖ A page-boundary deletion, an unchanged version and a restoration are distinguished (31.596166ms)
+✖ Multiple keys retain blank values, non-Latin text and literal markup (30.708875ms)
+✖ A tag named constructor appears and disappears like any other key (28.135666ms)
+✖ An unchanged page shows the English empty state and the next page contains creation (31.428084ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 2
+ℹ fail 9
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 740.019542
+
+✖ failing tests:
+
+test at history.test.mjs:64:1
+✖ Changing 10 → 25 → 50 → 10 preserves the element and resets the page and cursor (36.385166ms)
+  AssertionError [ERR_ASSERTION]: Missing versions per page control
+      at assertPage (./history.test.mjs:45:10)
+      at TestContext.<anonymous> (./history.test.mjs:66:3)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:90:1
+✖ A direct link with limit=25&page=2 loads the middle page and keeps its limit on page 3 (35.160208ms)
+  AssertionError [ERR_ASSERTION]: Missing versions per page control
+      at assertPage (./history.test.mjs:45:10)
+      at TestContext.<anonymous> (./history.test.mjs:92:3)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:121:1
+✖ Back and forward restore limits, ranges and version links after a page-size change (36.208792ms)
+  AssertionError [ERR_ASSERTION]: Missing versions per page control
+      at ./harness.mjs:269:14
+      at Object.u2 (eval at setup (./harness.mjs:232:17), <anonymous>:342:12)
+      at act (./harness.mjs:250:15)
+      at Object.change (./harness.mjs:267:5)
+      at TestContext.<anonymous> (./history.test.mjs:123:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:140:1
+✖ An unsupported limit falls back to 10 before sending a request (34.973625ms)
+  AssertionError [ERR_ASSERTION]: Missing versions per page control
+      at assertPage (./history.test.mjs:45:10)
+      at TestContext.<anonymous> (./history.test.mjs:142:3)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:158:1
+✖ Grouped history asks for predecessors without overwriting a disabled diff preference (31.7265ms)
+  AssertionError [ERR_ASSERTION]: Missing interactive control
+      at Object.click (./harness.mjs:256:12)
+      at TestContext.<anonymous> (./history.test.mjs:162:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:181:1
+✖ A page-boundary deletion, an unchanged version and a restoration are distinguished (31.596166ms)
+  AssertionError [ERR_ASSERTION]: Missing interactive control
+      at Object.click (./harness.mjs:256:12)
+      at TestContext.<anonymous> (./history.test.mjs:192:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:208:1
+✖ Multiple keys retain blank values, non-Latin text and literal markup (30.708875ms)
+  AssertionError [ERR_ASSERTION]: Missing interactive control
+      at Object.click (./harness.mjs:256:12)
+      at TestContext.<anonymous> (./history.test.mjs:217:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at history.test.mjs:236:1
+✖ A tag named constructor appears and disappears like any other key (28.135666ms)
+  TypeError: value.split is not a function
+      at x.TagValues [as constructor] (eval at setup (./harness.mjs:232:17), <anonymous>:22130:71)
+      at x.G [as render] (eval at setup (./harness.mjs:232:17), <anonymous>:275:17)
+      at z (eval at setup (./harness.mjs:232:17), <anonymous>:193:47)
+      at P (eval at setup (./harness.mjs:232:17), <anonymous>:114:147)
+      at B (eval at setup (./harness.mjs:232:17), <anonymous>:246:43)
+      at z (eval at setup (./harness.mjs:232:17), <anonymous>:207:94)
+      at P (eval at setup (./harness.mjs:232:17), <anonymous>:114:147)
+      at B (eval at setup (./harness.mjs:232:17), <anonymous>:246:43)
+      at z (eval at setup (./harness.mjs:232:17), <anonymous>:207:94)
+      at P (eval at setup (./harness.mjs:232:17), <anonymous>:114:147)
+
+test at history.test.mjs:245:1
+✖ An unchanged page shows the English empty state and the next page contains creation (31.428084ms)
+  AssertionError [ERR_ASSERTION]: Missing interactive control
+      at Object.click (./harness.mjs:256:12)
+      at TestContext.<anonymous> (./history.test.mjs:247:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+exit=1
