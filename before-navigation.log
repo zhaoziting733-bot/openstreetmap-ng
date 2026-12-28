@@ -1,0 +1,124 @@
+✔ The sidebar loads comments, exact version links and bounds without prefetching revisions (71.444666ms)
+✔ Changing changesets reuses the sidebar with fresh bounds and releases focus on close (72.028ms)
+✔ Opening and closing the diff keeps the current changeset, URL, discussion and history length (91.278ms)
+✔ Node diff shows added, modified and deleted tags and switches geometry without another request (130.212375ms)
+✔ Created, deleted and restored revisions focus only the visible side (195.571875ms)
+✔ Ways with the same numeric ID and revision as a node use way geometry on both sides (131.821291ms)
+✔ A failed request can be retried on the same revision without reloading the changeset (130.986708ms)
+✔ An older response arriving after selection cannot replace the current revision or map (91.692ms)
+✔ Closing during a delayed request releases its signal and keeps the changeset bounds (66.129541ms)
+✔ Switching the route during comparison discards the old geometry, diff and zoom subscription (106.680041ms)
+✔ No revisions leaves the discussion usable without a diff action (49.916375ms)
+✔ A relation with duplicate members, changed roles and no geometry clears the point and keeps order (98.188292ms)
+✔ An insertion between shared members trims both ends and retains original positions across pages (105.765667ms)
+✔ A single changed member role survives equal prefix and suffix trimming (95.72125ms)
+✔ Literal markup, long semicolon lists, blank strings, Unicode and a constructor tag survive encoding (91.500792ms)
+✔ A revision with unchanged tags, position and members shows the empty state (87.779ms)
+✔ A changeset without bounds still clears the focused element on close (91.555666ms)
+✔ Closing the entire sidebar while focused removes all GeoJSON and subscriptions (91.101791ms)
+✔ A missing predecessor can be retried without leaving stale member details (123.55475ms)
+✔ Coordinates separated by 0.0000001 degrees survive the wire format, labels and map focus (92.779208ms)
+✖ Returning to a changeset through another route does not auto-fetch the first node (225.482958ms)
+✖ Back and Forward restore the overview without an unsolicited revision request (224.273292ms)
+✖ A pending way request is aborted and cannot replace the overview on return (186.615166ms)
+✔ Same-ID history changes preserve the selected way and Before side (131.257958ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 21
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2551.360083
+
+✖ failing tests:
+
+test at return.test.mjs:61:1
+✖ Returning to a changeset through another route does not auto-fetch the first node (225.482958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    {
+  +   after: 'true',
+  +   diffCalls: 3,
+  +   focus: 'node#9007199254740993',
+  +   selection: 0,
+  +   zoomListeners: 0
+  -   after: null,
+  -   diffCalls: 2,
+  -   focus: 'changeset#812',
+  -   selection: null,
+  -   zoomListeners: 1
+    }
+
+      at overview (return.test.mjs:38:10)
+      at TestContext.<anonymous> (return.test.mjs:67:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { diffCalls: 3, selection: 0, after: 'true', focus: 'node#9007199254740993', zoomListeners: 0 },
+    expected: { diffCalls: 2, selection: null, after: null, focus: 'changeset#812', zoomListeners: 1 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at return.test.mjs:72:1
+✖ Back and Forward restore the overview without an unsolicited revision request (224.273292ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    {
+  +   after: 'true',
+  +   diffCalls: 3,
+  +   focus: 'node#9007199254740993',
+  +   selection: 0,
+  +   zoomListeners: 0
+  -   after: null,
+  -   diffCalls: 2,
+  -   focus: 'changeset#812',
+  -   selection: null,
+  -   zoomListeners: 1
+    }
+
+      at overview (return.test.mjs:38:10)
+      at TestContext.<anonymous> (return.test.mjs:77:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { diffCalls: 3, selection: 0, after: 'true', focus: 'node#9007199254740993', zoomListeners: 0 },
+    expected: { diffCalls: 2, selection: null, after: null, focus: 'changeset#812', zoomListeners: 1 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at return.test.mjs:82:1
+✖ A pending way request is aborted and cannot replace the overview on return (186.615166ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    {
+  +   after: 'true',
+  +   diffCalls: 3,
+  +   focus: 'node#9007199254740993',
+  +   selection: 0,
+  +   zoomListeners: 0
+  -   after: null,
+  -   diffCalls: 2,
+  -   focus: 'changeset#812',
+  -   selection: null,
+  -   zoomListeners: 1
+    }
+
+      at overview (return.test.mjs:38:10)
+      at TestContext.<anonymous> (return.test.mjs:96:9)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { diffCalls: 3, selection: 0, after: 'true', focus: 'node#9007199254740993', zoomListeners: 0 },
+    expected: { diffCalls: 2, selection: null, after: null, focus: 'changeset#812', zoomListeners: 1 },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
