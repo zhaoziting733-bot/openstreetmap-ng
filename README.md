@@ -22,3 +22,5 @@ On base 918b3ccff8a20cba4bf68d96e00d1ffe0710dd93 the test first fails on a JPEG 
 - PDF.js reopens and renders each PDF at pixel ratios 1 and 2. Checks cover page dimensions, marker and crop pixels, selectable English credits, a non-Latin canvas fallback, and disabled credits. The Unicode test checks for drawn ink, not glyph shapes.
 - SVG is parsed as XML and the embedded PNG is decoded and sampled. The browser test also reloads the entire SVG as an image and checks crop and marker pixels.
 - The fixture supplies the canvas, a synthetic marker, bounds, projection and translation strings. It stubs unrelated services and sidebar controls. No map tiles, real WebGL context, external render service or filesystem downloads are needed for the browser run. Street labels remain pixels in both documents.
+
+Additional [WebGL checks](webgl/README.md) cover actual MapLibre rendering with local GeoJSON.

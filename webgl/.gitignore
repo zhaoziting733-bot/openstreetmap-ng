@@ -1,0 +1,6 @@
+node_modules/
+out/
+output/
+.playwright-cli/
+chrome1.json
+chrome2.json
