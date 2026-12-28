@@ -1,0 +1,26 @@
+✔ the browser fixture matches the configured payload size and macro export (0.456125ms)
+✔ user.avatar: cancelling does not submit, a named empty image never removes or changes the preset (44.219417ms)
+✔ user.avatar: 50 MiB + 1 is rejected before reading, a 321 KiB replacement clears feedback (28.341667ms)
+✔ user.avatar: failed read keeps previous image and permits the exact same File to be retried (17.45125ms)
+✔ user.avatar: a rejected RPC keeps the old image and retry succeeds (18.417333ms)
+✔ user.avatar: only explicit remove sends the default preset or an empty byte array (21.646708ms)
+✔ user.background: cancelling does not submit, a named empty image never removes or changes the preset (16.357625ms)
+✔ user.background: 50 MiB + 1 is rejected before reading, a 321 KiB replacement clears feedback (26.047917ms)
+✔ user.background: failed read keeps previous image and permits the exact same File to be retried (16.781ms)
+✔ user.background: a rejected RPC keeps the old image and retry succeeds (20.097042ms)
+✔ user.background: only explicit remove sends the default preset or an empty byte array (18.815375ms)
+✔ app.avatar: cancelling does not submit, a named empty image never removes or changes the preset (18.731917ms)
+✔ app.avatar: 50 MiB + 1 is rejected before reading, a 321 KiB replacement clears feedback (24.893209ms)
+✔ app.avatar: failed read keeps previous image and permits the exact same File to be retried (22.9265ms)
+✔ app.avatar: a rejected RPC keeps the old image and retry succeeds (19.959667ms)
+✔ app.avatar: only explicit remove sends the default preset or an empty byte array (19.797625ms)
+✔ user.avatar: Gravatar can be selected and reset explicitly after an invalid file (19.983333ms)
+✔ user.avatar: exactly 50 MiB is accepted and bytes arrive intact (20.632167ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 593.009375
