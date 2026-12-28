@@ -1,0 +1,32 @@
+✔ fixture uses the bundled Liberty style, including extruded buildings (2.005958ms)
+✔ direct add LA at full opacity and remove (1.42525ms)
+✔ applyMapState LA and restore in place (0.926125ms)
+✔ direct add AL at full opacity and remove (1.307458ms)
+✔ applyMapState AL and restore in place (0.83675ms)
+✔ direct add LAG at full opacity and remove (0.7035ms)
+✔ applyMapState LAG and restore in place (0.947125ms)
+✔ direct add LGA at full opacity and remove (0.690166ms)
+✔ applyMapState LGA and restore in place (0.8315ms)
+✔ direct add ALG at full opacity and remove (1.207542ms)
+✔ applyMapState ALG and restore in place (0.754208ms)
+✔ direct add AGL at full opacity and remove (0.613625ms)
+✔ applyMapState AGL and restore in place (0.660666ms)
+✔ direct add GAL at full opacity and remove (0.58525ms)
+✔ applyMapState GAL and restore in place (1.572166ms)
+✔ direct add GLA at full opacity and remove (0.580958ms)
+✔ applyMapState GLA and restore in place (0.61875ms)
+✔ layer codes and hash round-trip across maps, even when drawing order differs (0.807167ms)
+✔ Liberty -> standard -> CyclOSM -> Liberty while aerial and GPS stay enabled (1.585916ms)
+✔ raster-only path retains ordinary priority and the stored partial opacity (0.090375ms)
+✔ toggle repeatedly including opacity zero, restore storage and exact style (1.06875ms)
+✔ an independent map does not inherit hybrid styling or moves (1.153958ms)
+✔ eventless preview map still draws the right stack (0.619834ms)
+✔ toggling imagery emits only its own add and remove events (0.936125ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 90.430666

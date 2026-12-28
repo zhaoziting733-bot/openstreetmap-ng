@@ -1,0 +1,4 @@
+7 base layers × 4 overlay configurations = 28 states
+Below imagery (background, raster and fills), above imagery (transportation lines, symbols, POIs): 19/19, 0/58, 0/25, 0/4
+Transitions passed: 728/784
+assertion imagery placement: 56
